@@ -1,4 +1,4 @@
-name: Generar APK de kemusicya
+name: Generar APK de Cyberyal
 
 on:
   workflow_dispatch:
