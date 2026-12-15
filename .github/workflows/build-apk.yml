@@ -44,8 +44,13 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug
 
+      - name: Renombrar la APK
+        run: |
+          mkdir -p salida
+          cp android/app/build/outputs/apk/debug/app-debug.apk salida/Cyberyal.apk
+
       - name: Subir la APK para descargarla
         uses: actions/upload-artifact@v4
         with:
-          name: kemusicya-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: Cyberyal
+          path: salida/Cyberyal.apk
